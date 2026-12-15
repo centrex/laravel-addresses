@@ -53,7 +53,7 @@ class AddressesServiceProvider extends ServiceProvider
         $this->mergeConfigFrom(__DIR__ . '/../config/config.php', 'laravel-addresses');
         $this->mergeConfigFrom(__DIR__ . '/../config/config.php', 'addresses');
 
-        $this->app->singleton(Addresses::class, fn (): Addresses => new Addresses());
+        $this->app->singleton(Addresses::class, fn (): Addresses => new Addresses);
         $this->app->alias(Addresses::class, 'addresses');
     }
 }
