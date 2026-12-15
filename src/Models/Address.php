@@ -114,7 +114,7 @@ class Address extends Model
         'lat'         => 'decimal:7',
         'lng'         => 'decimal:7',
         'geocoded_at' => 'datetime',
-        'deleted_at' => 'datetime',
+        'deleted_at'  => 'datetime',
     ];
 
     /** {@inheritdoc} */
@@ -432,6 +432,6 @@ class Address extends Model
 
     protected static function newFactory(): AddressFactory
     {
-        return new AddressFactory();
+        return new AddressFactory;
     }
 }

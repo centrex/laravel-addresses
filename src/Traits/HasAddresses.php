@@ -175,7 +175,7 @@ trait HasAddresses
     public function validateAddress(array $attributes): Validator
     {
         $model = config('laravel-addresses.addresses.model', Address::class);
-        $rules = (new $model())->getValidationRules();
+        $rules = (new $model)->getValidationRules();
 
         return validator($attributes, $rules);
     }
@@ -183,7 +183,7 @@ trait HasAddresses
     public function validateOnlyGivenAttributes(array $attributes): array
     {
         $model = config('laravel-addresses.addresses.model', Address::class);
-        $rules = (new $model())->getValidationRules();
+        $rules = (new $model)->getValidationRules();
 
         // Filter rules to only include keys present in the attributes
         $filteredRules = array_intersect_key($rules, $attributes);

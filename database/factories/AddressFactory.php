@@ -17,13 +17,13 @@ class AddressFactory extends Factory
     public function definition(): array
     {
         return [
-            'street'     => $this->faker->streetAddress(),
-            'city'       => $this->faker->city(),
-            'state'      => $this->faker->state(),
-            'post_code'  => $this->faker->postcode(),
-            'country_id' => null,
-            'is_primary' => false,
-            'is_billing' => false,
+            'street'      => $this->faker->streetAddress(),
+            'city'        => $this->faker->city(),
+            'state'       => $this->faker->state(),
+            'post_code'   => $this->faker->postcode(),
+            'country_id'  => null,
+            'is_primary'  => false,
+            'is_billing'  => false,
             'is_shipping' => false,
         ];
     }
